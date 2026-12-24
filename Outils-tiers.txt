@@ -1,11 +1,1 @@
-Outils utilisés dans Voicemeeter-Shengun.exe
 
-VMChroma 0.3.1, par emkaix
-Licence : GPLv3 (texte complet dans GPLv3.txt)
-Projet : https://github.com/emkaix/voicemeeter-chroma
-Code source de cette version : https://github.com/emkaix/voicemeeter-chroma/releases/tag/v0.3.1
-
-Thème de départ : catppuccin-mocha, par emkaix
-https://github.com/emkaix/voicemeeter-theme-catppuccin-mocha
-
-Voicemeeter appartient à VB-Audio : https://vb-audio.com
