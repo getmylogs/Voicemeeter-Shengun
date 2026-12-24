@@ -35,6 +35,8 @@
 
 Le fichier n'est pas signé, donc Windows peut afficher un avertissement. Il demande aussi les droits administrateur, pour écrire dans le dossier de Voicemeeter.
 
+Garde Internet allumé pendant l'installation : le fichier télécharge un petit composant libre (1 Mo) depuis sa page officielle.
+
 ## Revenir en arrière
 
 Supprime le raccourci « Voicemeeter-Shengun » et relance le Voicemeeter Banana normal.
@@ -43,4 +45,4 @@ Supprime le raccourci « Voicemeeter-Shengun » et relance le Voicemeeter Banana
 
 - Créé par [Shęngũn](https://github.com/getmylogs).
 
-<sub>Licences et code source des outils utilisés : [Outils-tiers.txt](Outils-tiers.txt). Projet non affilié à VB-Audio.</sub>
+<sub>Projet non affilié à VB-Audio.</sub>
